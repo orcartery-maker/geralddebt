@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Loan extends Model
 {
+    
     public function debtor(): BelongsTo
     {
         return $this->belongsTo(Debtor::class);
